@@ -1,0 +1,3 @@
+User-agent: *
+Allow: /
+Sitemap: https://xn--doucat-g01o546p.com/sitemap.xml

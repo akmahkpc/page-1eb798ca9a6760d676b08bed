@@ -1,0 +1,122 @@
+{
+  "version": 2,
+  "template_version": "d39ce472eeb3cc3f10e7",
+  "page_size": 20,
+  "site_id": "ec1a52963878a470224be32e",
+  "owner": "akmahkpc",
+  "repo": "page-1eb798ca9a6760d676b08bed",
+  "title": "影子",
+  "mode": "repo",
+  "articles": [
+    {
+      "id": "1eb798ca9a6760d676b08bed",
+      "a": "影子",
+      "b": "稳定全球clash加速器",
+      "entity": "影子",
+      "brand": "影子",
+      "separator": "|",
+      "path": "index.html",
+      "hash": "d0497da764719168c7693217818ff8d7c606966b24cff35df4abc8da8debd702",
+      "content": {
+        "primary_entity": "影子",
+        "keyword1": "影子",
+        "keyword2": "稳定全球clash加速器",
+        "content": {
+          "AI_CLIENTS_INTRO": "按设备系统挑选客户端，再导入订阅信息即可开始使用。",
+          "AI_CLIENTS_TITLE": "客户端按设备选择",
+          "AI_CLOSING_TEXT": "选好贴合使用习惯的套餐，完成订阅配置就能连接。",
+          "AI_CLOSING_TITLE": "从合适套餐开始",
+          "AI_DESCRIPTION": "，围绕设备数量、每月流量和线路类型划分三档套餐，基础版适合轻度手机用户，旗舰版提供 IPLC 专线满足游戏与高清流媒体需求，团队版支持二十台设备同时在线，方便小型工作室统一管理。",
+          "AI_FEATURES_INTRO": "套餐差异主要体现在流量额度、设备上限和线路等级，选择时可以按实际使用人数判断。",
+          "AI_FEATURES_TITLE": "三档套餐怎么选",
+          "AI_FEATURE_TEXT_1": "基础版每月 100GB、3 台设备，适合手机与平板日常浏览。",
+          "AI_FEATURE_TEXT_2": "旗舰版每月 300GB、5 台设备，IPLC 专线对游戏延迟更友好。",
+          "AI_FEATURE_TEXT_3": "团队版每月 1000GB、20 台设备，可做企业定制路由。",
+          "AI_FEATURE_TITLE_1": "个人轻量",
+          "AI_FEATURE_TITLE_2": "游戏影音",
+          "AI_FEATURE_TITLE_3": "多人协作",
+          "AI_GUIDE_INTRO": "确定套餐后，在对应客户端填入订阅地址即可完成配置。",
+          "AI_GUIDE_TITLE": "三步完成使用",
+          "AI_HERO_INTRO": "影子提供面向跨境访问的加速订阅，按流量与设备数分为基础版、旗舰版和团队版，用户可依自身终端数量与线路需求选择，并在常用客户端导入订阅信息。",
+          "AI_HERO_SUBTITLE": "按设备与流量挑套餐",
+          "AI_HIGHLIGHT_1": "三档套餐覆盖个人到团队",
+          "AI_HIGHLIGHT_2": "IPLC 专线优化游戏延迟",
+          "AI_HIGHLIGHT_3": "年付价格更省，灵活按月订阅",
+          "AI_PLANS_INTRO": "基础版 ¥15/月，旗舰版 ¥35/月，团队版 ¥85/月，年付依次为 ¥150、¥350、¥850。",
+          "AI_PLANS_TITLE": "套餐价格与流量对比",
+          "AI_STEP_TEXT_1": "先确认常用设备数量和每月大致流量，在基础版、旗舰版、团队版之间做取舍。",
+          "AI_STEP_TEXT_2": "查看所选套餐支持的设备上限与线路类型，核对是否满足流媒体或游戏需求。",
+          "AI_STEP_TEXT_3": "按设备系统下载对应客户端，导入订阅地址后即可开始连接使用。",
+          "AI_STEP_TITLE_1": "确定使用需求",
+          "AI_STEP_TITLE_2": "核对适配条件",
+          "AI_STEP_TITLE_3": "配置订阅连接",
+          "AI_VISUAL_TITLE": "影子加速订阅",
+          "AI_FAQ_ANSWER_1": "基础版每月 100GB、支持 3 台设备；旗舰版每月 300GB、支持 5 台设备并含 IPLC 专线；团队版每月 1000GB、支持 20 台设备，按使用人数与流量需求选择即可。",
+          "AI_FAQ_ANSWER_2": "基础版支持 3 台，旗舰版支持 5 台，团队版支持 20 台设备同时在线，按家庭成员或团队人数选择合适档位。",
+          "AI_FAQ_ANSWER_3": "基础版解锁基础流媒体，旗舰版与团队版支持全节点原生流媒体解锁，有 4K 流媒体需求可选择旗舰版及以上。",
+          "AI_FAQ_ANSWER_4": "三个套餐都提供按年付选项：基础版 ¥150/年、旗舰版 ¥350/年、团队版 ¥850/年，长期使用比月付节省约两个月费用。",
+          "AI_FAQ_ANSWER_5": "在客户端应用中导入订阅链接，Windows 与 macOS 使用桌面客户端，Android 与 iOS 使用移动端应用，路由器可手动配置订阅地址。",
+          "AI_FAQ_INTRO": "订阅导入、设备限制与付费周期。",
+          "AI_FAQ_QUESTION_1": "基础版、旗舰版和团队版的主要区别是什么？",
+          "AI_FAQ_QUESTION_2": "每个套餐支持几台设备同时在线？",
+          "AI_FAQ_QUESTION_3": "哪个套餐支持全节点流媒体解锁？",
+          "AI_FAQ_QUESTION_4": "年付价格与月付相比能省多少？",
+          "AI_FAQ_QUESTION_5": "如何在客户端配置影子订阅？",
+          "AI_FAQ_TITLE": "常见问题"
+        },
+        "plans": [
+          {
+            "name": "基础版",
+            "price": "¥15/月",
+            "annual_price": "按年付仅需 ¥150/年",
+            "features": [
+              "每月 100GB 极速流量",
+              "支持 3 台设备同时在线",
+              "解锁基础流媒体",
+              "普通线路节点池"
+            ]
+          },
+          {
+            "name": "旗舰版",
+            "price": "¥35/月",
+            "annual_price": "按年付仅需 ¥350/年",
+            "featured": true,
+            "features": [
+              "每月 300GB 极速流量",
+              "支持 5 台设备同时在线",
+              "全节点原生流媒体解锁",
+              "IPLC 专线游戏加速优化",
+              "7x24 优先工单支持"
+            ]
+          },
+          {
+            "name": "团队版",
+            "price": "¥85/月",
+            "annual_price": "按年付仅需 ¥850/年",
+            "features": [
+              "每月 1000GB 极速流量",
+              "支持 20 台设备同时在线",
+              "VIP 专属高带宽节点",
+              "支持企业定制路由",
+              "专属客户经理服务"
+            ]
+          }
+        ],
+        "clients": []
+      }
+    }
+  ],
+  "domain": {
+    "apex": "xn--doucat-g01o546p.com",
+    "host": "xn--doucat-g01o546p.com"
+  },
+  "file_hashes": {
+    "index.html": "23912054bb7dc964c7f1429c8dc5b4305822f7145c7acbbaed99ea2b00bb05d6",
+    "sitemap.xml": "d9044f2ea1e3918bd8f42482698367a992651acbd95b27c99774288b5bd31bd5",
+    ".nojekyll": "12ae32cb1ec02d01eda3581b127c1fee3b0dc53572ed6baf239721a03d82e126",
+    "CNAME": "1dd7a6325a7e8a19fbe95337a0160e95d21131dd83245ad066dd421f617c488c",
+    "robots.txt": "b60f16012c8878ffcdf28709fa4667ed89108efc9ca10d0f28768218f4cc3834",
+    "5cb79a4edc76649fc9add1509fc3e52c.txt": "053a0b90ba40acf3abf99ec351d8fcd7cd9e83d86c68961c0fb6f3fbcd6f5e93"
+  },
+  "revision": "855d04a6cda30994c4d01c6f9bf96bf97f2a8d92da9468a84a9809f909970df0"
+}
